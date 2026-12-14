@@ -207,6 +207,9 @@ importers:
         specifier: ^3.7.3
         version: 3.7.3
     devDependencies:
+      '@netlify/plugin-nextjs':
+        specifier: ^5.16.11
+        version: 5.16.11
       '@tailwindcss/turbopack':
         specifier: 4.3.3
         version: 4.3.3
@@ -559,6 +562,10 @@ packages:
 
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
+
+  '@netlify/plugin-nextjs@5.16.11':
+    resolution: {integrity: sha512-6ckqzvI65l1vCT5AN/8XwCNODlMV1PQ8bhUMcr0k2cCI/senF0cYhDV/bpgc9UUXa/isEZCuQY+cTXPMSiX7Mw==}
+    engines: {node: '>=18.0.0'}
 
   '@next/env@16.5.1':
     resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
@@ -2553,6 +2560,8 @@ snapshots:
       keyv: 5.6.0
 
   '@keyv/serialize@1.1.1': {}
+
+  '@netlify/plugin-nextjs@5.16.11': {}
 
   '@next/env@16.5.1': {}
 
