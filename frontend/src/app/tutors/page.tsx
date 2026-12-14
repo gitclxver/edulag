@@ -47,7 +47,7 @@ export default function TutorsPage() {
           <div className="tutors-grid">
             {tutors.map((tutor) => (
               <article key={tutor.id} className="tutor-card">
-                <TutorAvatar name={tutor.name} image={tutor.image} />
+                <TutorAvatar name={tutor.name} />
 
                 <div className="tutor-card-content">
                   <span className="tutor-role">{tutor.role}</span>
